@@ -77,8 +77,8 @@ export default function Navbar() {
               </Button>
             )}
               <motion.a
-                href="/BivekKarki_Resume_Frontenddeveloper.pdf"
-                download="BivekKarki_Resume_Frontenddeveloper.pdf"
+                href="/BivekKarki_Resume_WebDev.pdf"
+                download="BivekKarki_Resume_WebDev.pdf"
               >
                 
                 <Button variant="default" size="sm" className="bg-secondary hover:bg-secondary/90">
