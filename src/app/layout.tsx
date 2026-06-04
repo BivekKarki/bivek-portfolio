@@ -2,7 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
-import bivek from "../../public/images/bivek1.jpg"
+// import bivek from "../../public/images/bivek1.jpg"
 
 export const metadata: Metadata = {
   icons: "images/bivek1.jpg",
